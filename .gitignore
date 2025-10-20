@@ -1,0 +1,31 @@
+/.history/
+*.pyc
+__pycache__/
+
+/gpt_dump/
+/gpt_cache.db
+/gpt_log.txt
+/.env
+
+# Python packaging/build artifacts
+/*.egg-info/
+/*.egg
+/build/
+/dist/
+/*.whl
+
+# Virtual environments
+/.venv/
+/.python-version
+
+# IDE/OS noise (optional common entries)
+.DS_Store
+.pytest_cache/
+/.mypy_cache/
+/.ruff_cache/
+
+.coverage
+
+htmlcov/
+
+coverage.xml
