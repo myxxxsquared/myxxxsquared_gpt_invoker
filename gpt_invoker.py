@@ -31,6 +31,7 @@ import re
 import sqlite3
 import threading
 import traceback
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from typing import Optional
 
@@ -39,7 +40,11 @@ from dotenv import load_dotenv
 from openai import OpenAI
 from openai.types.chat import ChatCompletion, ChatCompletionMessageParam
 
-__version__ = "0.2.0"
+try:
+    __version__ = version(__name__)
+except PackageNotFoundError:
+    __version__ = "UNKNOWN"
+
 
 logger = logging.getLogger(__name__)
 

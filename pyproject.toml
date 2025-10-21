@@ -1,14 +1,14 @@
 [project]
 name = "myxxxsquared-gpt-invoker"
-version = "0.2.0"
+version = "0.2.1"
 description = "Thin OpenAI Chat Completions invoker with SQLite caching, usage/cost tracking, and reproducible Markdown dumps."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
 dependencies = [
-    "colorlog>=6.7.0",
-    "openai>=1.0.0",
+    "colorlog>=6.4.0",
+    "openai>=2.0.0",
     "python-dotenv>=1.0.0",
 ]
 
